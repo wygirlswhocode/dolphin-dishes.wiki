@@ -1,1 +1,1 @@
-Welcome to the WY Eats wiki!
+Welcome to the Dolphin Dishes wiki!
